@@ -1,0 +1,34 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- 主体 (矩形伺服外壳) -->
+  <rect x="18" y="35" width="68" height="60" rx="6" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
+  <!-- 外壳顶面 -->
+  <rect x="18" y="35" width="68" height="12" rx="6" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="18" y="41" width="68" height="6" fill="#fca5a5"/>
+  <!-- 输出齿轮轴 -->
+  <circle cx="52" cy="35" r="10" fill="#ef4444" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="52" cy="35" r="5" fill="#fca5a5"/>
+  <!-- 输出臂/舵机臂 -->
+  <rect x="48" y="16" width="8" height="22" rx="3" fill="#ef4444"/>
+  <rect x="36" y="16" width="32" height="8" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="52" cy="20" r="3" fill="#ef4444"/>
+  <!-- 减速箱指示线 -->
+  <line x1="30" y1="47" x2="74" y2="47" stroke="#ef4444" stroke-width="1" opacity="0.4"/>
+  <circle cx="38" cy="52" r="5" fill="#fca5a5" stroke="#ef4444" stroke-width="1"/>
+  <circle cx="52" cy="52" r="7" fill="#fca5a5" stroke="#ef4444" stroke-width="1"/>
+  <circle cx="67" cy="52" r="5" fill="#fca5a5" stroke="#ef4444" stroke-width="1"/>
+  <!-- 底部安装翼 -->
+  <rect x="10" y="82" width="14" height="8" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="76" y="82" width="14" height="8" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+  <!-- 安装孔 -->
+  <circle cx="17" cy="86" r="2.5" fill="white" stroke="#ef4444" stroke-width="1"/>
+  <circle cx="83" cy="86" r="2.5" fill="white" stroke="#ef4444" stroke-width="1"/>
+  <!-- 连接器 (3线) -->
+  <rect x="78" y="55" width="16" height="22" rx="3" fill="#fca5a5" stroke="#ef4444" stroke-width="1.5"/>
+  <!-- 信号线 (橙色) 电源(红色) 地线(棕色) -->
+  <line x1="94" y1="60" x2="106" y2="55" stroke="#f97316" stroke-width="2" stroke-linecap="round"/>
+  <line x1="94" y1="66" x2="108" y2="64" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
+  <line x1="94" y1="72" x2="106" y2="73" stroke="#92400e" stroke-width="2" stroke-linecap="round"/>
+  <!-- 标签 -->
+  <rect x="26" y="67" width="40" height="14" rx="3" fill="#ef4444" opacity="0.12"/>
+  <text x="46" y="77" text-anchor="middle" font-size="8" fill="#991b1b" font-family="sans-serif" font-weight="600">SERVO</text>
+</svg>

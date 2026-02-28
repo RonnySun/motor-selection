@@ -1,0 +1,35 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- 主体外壳 (线性执行器) -->
+  <rect x="8" y="42" width="72" height="36" rx="7" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <!-- 外壳顶面 -->
+  <ellipse cx="44" cy="42" rx="36" ry="5" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <!-- 驱动线圈分区线 -->
+  <line x1="28" y1="47" x2="28" y2="76" stroke="#8b5cf6" stroke-width="1" opacity="0.4"/>
+  <line x1="44" y1="47" x2="44" y2="76" stroke="#8b5cf6" stroke-width="1" opacity="0.4"/>
+  <line x1="60" y1="47" x2="60" y2="76" stroke="#8b5cf6" stroke-width="1" opacity="0.4"/>
+  <!-- 线圈绕组纹理 -->
+  <rect x="14" y="50" width="12" height="18" rx="3" fill="#c4b5fd" opacity="0.7"/>
+  <rect x="30" y="50" width="12" height="18" rx="3" fill="#a78bfa" opacity="0.7"/>
+  <rect x="46" y="50" width="12" height="18" rx="3" fill="#c4b5fd" opacity="0.7"/>
+  <rect x="62" y="50" width="10" height="18" rx="3" fill="#a78bfa" opacity="0.7"/>
+  <!-- 线性导轨/滑杆 -->
+  <rect x="78" y="54" width="36" height="12" rx="4" fill="#8b5cf6"/>
+  <rect x="80" y="56" width="34" height="8" rx="3" fill="#a78bfa"/>
+  <!-- 活塞/滑块 -->
+  <rect x="78" y="50" width="14" height="20" rx="4" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <!-- 端头 -->
+  <rect x="108" y="56" width="8" height="8" rx="2" fill="#7c3aed"/>
+  <!-- 位移箭头 -->
+  <path d="M88 95 L108 95" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"/>
+  <path d="M104 91 L110 95 L104 99" fill="#8b5cf6"/>
+  <!-- 端部安装法兰 -->
+  <rect x="8" y="38" width="8" height="44" rx="4" fill="#c4b5fd" stroke="#8b5cf6" stroke-width="1.5"/>
+  <circle cx="12" cy="46" r="2.5" fill="white" stroke="#8b5cf6" stroke-width="1"/>
+  <circle cx="12" cy="74" r="2.5" fill="white" stroke="#8b5cf6" stroke-width="1"/>
+  <!-- 三相导线 -->
+  <line x1="14" y1="78" x2="8" y2="100" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="22" y1="78" x2="18" y2="100" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="78" x2="28" y2="100" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/>
+  <!-- 标签 -->
+  <text x="44" y="68" text-anchor="middle" font-size="7" fill="#4c1d95" font-family="sans-serif" font-weight="600" opacity="0.7">LINEAR</text>
+</svg>

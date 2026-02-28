@@ -1,0 +1,27 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- 主体圆柱 -->
+  <rect x="22" y="28" width="65" height="58" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <!-- 顶部椭圆 -->
+  <ellipse cx="54" cy="28" rx="32.5" ry="5.5" fill="#fde68a" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- 永磁体 (两侧弧形) -->
+  <path d="M24 40 C22 45 22 70 24 75" stroke="#b45309" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M85 40 C87 45 87 70 85 75" stroke="#b45309" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- 后端盖 (有刷侧) -->
+  <rect x="22" y="30" width="14" height="54" rx="5" fill="#fcd34d" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- 整流子/电刷区域 -->
+  <rect x="25" y="46" width="8" height="22" rx="2" fill="#f59e0b" opacity="0.5"/>
+  <line x1="29" y1="46" x2="29" y2="68" stroke="#92400e" stroke-width="1" stroke-dasharray="3 2"/>
+  <!-- 前端盖 -->
+  <rect x="87" y="30" width="12" height="54" rx="4" fill="#fde68a" stroke="#f59e0b" stroke-width="1.5"/>
+  <!-- 出轴 -->
+  <rect x="99" y="47" width="16" height="20" rx="4" fill="#f59e0b"/>
+  <rect x="101" y="50" width="12" height="14" rx="3" fill="#fbbf24"/>
+  <!-- 中心虚线 (轴线) -->
+  <line x1="22" y1="57" x2="87" y2="57" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4 3" opacity="0.5"/>
+  <!-- 导线 (正负极) -->
+  <line x1="24" y1="82" x2="15" y2="108" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="34" y1="82" x2="28" y2="108" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 品牌区 -->
+  <rect x="40" y="50" width="40" height="14" rx="3" fill="#f59e0b" opacity="0.15"/>
+  <text x="60" y="60" text-anchor="middle" font-size="8" fill="#92400e" font-family="sans-serif" font-weight="600">DC Motor</text>
+</svg>

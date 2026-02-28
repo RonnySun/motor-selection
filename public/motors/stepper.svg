@@ -1,0 +1,32 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- 主体 (NEMA 方形外壳) -->
+  <rect x="15" y="25" width="90" height="70" rx="5" fill="#ede9fe" stroke="#6366f1" stroke-width="2"/>
+  <!-- 侧面阴影 -->
+  <rect x="15" y="85" width="90" height="10" rx="3" fill="#c4b5fd"/>
+  <!-- 前端盖 -->
+  <rect x="18" y="28" width="84" height="57" rx="3" fill="#f5f3ff"/>
+  <!-- 安装孔 (四角) -->
+  <circle cx="28" cy="38" r="4.5" fill="white" stroke="#6366f1" stroke-width="1.5"/>
+  <circle cx="92" cy="38" r="4.5" fill="white" stroke="#6366f1" stroke-width="1.5"/>
+  <circle cx="28" cy="75" r="4.5" fill="white" stroke="#6366f1" stroke-width="1.5"/>
+  <circle cx="92" cy="75" r="4.5" fill="white" stroke="#6366f1" stroke-width="1.5"/>
+  <!-- 定子极 (线圈) -->
+  <rect x="42" y="31" width="36" height="10" rx="3" fill="#a5b4fc" opacity="0.9"/>
+  <rect x="42" y="72" width="36" height="10" rx="3" fill="#a5b4fc" opacity="0.9"/>
+  <rect x="18" y="48" width="10" height="17" rx="3" fill="#a5b4fc" opacity="0.9"/>
+  <rect x="92" y="48" width="10" height="17" rx="3" fill="#a5b4fc" opacity="0.9"/>
+  <!-- 中心转子圆 -->
+  <circle cx="60" cy="56" r="18" fill="white" stroke="#6366f1" stroke-width="1.5"/>
+  <!-- 转子 -->
+  <circle cx="60" cy="56" r="10" fill="#6366f1"/>
+  <!-- 轴孔 -->
+  <circle cx="60" cy="56" r="3.5" fill="white"/>
+  <!-- 输出轴 -->
+  <rect x="52" y="10" width="16" height="18" rx="3" fill="#6366f1"/>
+  <rect x="55" y="10" width="10" height="6" rx="2" fill="#818cf8"/>
+  <!-- 导线 -->
+  <line x1="25" y1="95" x2="20" y2="110" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+  <line x1="35" y1="95" x2="32" y2="110" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+  <line x1="45" y1="95" x2="44" y2="110" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+  <line x1="55" y1="95" x2="56" y2="110" stroke="#a5b4fc" stroke-width="2" stroke-linecap="round"/>
+</svg>
